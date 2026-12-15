@@ -24,7 +24,7 @@ Site vitrine présentant les activités de la Maison karukéra visiteurs pour :
 - JavaScript
 
 ## Utilisation
-Ouvrez le site à l'adresse et consultez la version en ligne :  `http://localhost:3000`
+Ouvrez le site à l'adresse et consultez la version en ligne : (https://desireelaguerretehani.github.io/Site-vitrine-maison-karuk-ra-/#)
 
 ## Structure du projet
 
