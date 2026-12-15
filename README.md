@@ -17,7 +17,8 @@ Site vitrine présentant les activités de la Maison karukéra visiteurs pour :
 - Page d'accueil avec présentation de la maison 
 - Formulaire de contact
 - Design responsive (mobile et desktop)
-- Galeries photos
+- Galerie photo
+- Galerie événement 
 
 ## Technologies
 - HTML5 / CSS
