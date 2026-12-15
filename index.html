@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maison Karukéra — Pointe-à-Pitre</title>
+  <meta name="description" content="Maison Karukéra à Pointe-à-Pitre, Guadeloupe. Découvrez la maison, ses événements et ses informations pratiques." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- BOUTON MENU (pas de barre) -->
+  <button class="menu-btn" id="menuBtn" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">
+    <span></span><span></span>
+  </button>
+  <nav class="menu" id="menu" aria-label="Navigation principale">
+    <a href="#accueil">Accueil</a>
+    <a href="#maison">La maison</a>
+    <a href="#decouvrir">À découvrir</a>
+    <a href="#agenda">Événements</a>
+    <a href="#infos">Infos pratiques</a>
+  </nav>
+
+  <!-- HERO -->
+  <header id="accueil" class="hero">
+    <img class="hero-bg" src="images/image.jpg" alt="Façade de la Maison Karukéra et son escalier d’entrée" />
+    <div class="topbar">
+      <nav class="top-left" aria-label="Navigation">
+        <a href="#maison">La maison</a>
+        <a href="#decouvrir">À découvrir</a>
+      </nav>
+      <!-- LOGO : dépose ton fichier logo.png à côté de index.html (sinon le nom s’affiche en texte) -->
+      <a href="#accueil" class="logo">
+        <img src="images/IMG_2733.jpg" alt="Maison Karukéra" onerror="this.replaceWith(document.createTextNode('Maison Karukéra'))" />
+      </a>
+      <nav class="top-right" aria-label="Navigation">
+        <a href="#agenda">Événements</a>
+        <a href="#infos">Infos pratiques</a>
+      </nav>
+    </div>
+    <div class="hero-content">
+      <h1>Maison Karukéra</h1>
+      <p>La porte d’entrée vers la Guadeloupe, place de la Victoire.</p>
+      <a href="#maison" class="btn">Découvrir la maison</a>
+    </div>
+  </header>
+<br/> 
+  <!-- LA MAISON : image pleine largeur + panneau superposé -->
+  <section id="maison" class="maison">
+    <img class="maison-img" src="images/images copie.jpeg" alt="La Maison Karukéra vue depuis la place, avec son toit rouge et ses balcons" />
+    <div class="maison-panel">
+      <h2>Une maison au cœur de Pointe-à-Pitre</h2>
+      <p>
+        Balad Péyi, la Guadeloupe à portée de main
+Au cœur de Pointe-à-Pitre, la Maison Karukéra rouvre sa façade de 1927 pour vous accueillir. Au rez-de-chaussée, Balad Péyi vous invite à une balade immersive à travers les sites du Département.
+Entrez, découvrez, puis partez à la rencontre de l'île aux belles eaux.
+Le mot « immersive » est de moi : l'article parle d'une scénographie touristique, sans autre détail. Si Balad Péyi est plutôt interactif, sonore ou en réalité virtuelle, dis-le-moi et j'ajuste la phrase.
+      </p>
+      <p>Colonnes blanches, balcons à balustres, toit rouge : sa façade se reconnaît entre toutes.</p>
+    </div>
+  </section>
+
+  <!-- À DÉCOUVRIR : carrousel plein écran -->
+  <section id="decouvrir" class="decouvrir">
+    <div class="decouvrir-head">
+      <h2>Ce que vous trouverez</h2>
+      <p>Un lieu pour s’informer, se rencontrer et découvrir la Guadeloupe.</p>
+    </div>
+
+    <div class="carousel" aria-roledescription="carrousel">
+      <div class="carousel-track" id="carouselTrack">
+        <figure class="slide">
+          <img src="images/image.jpg" alt="Entrée de la Maison Karukéra et son escalier" />
+          <figcaption><strong>Accueil et information</strong>Des conseils pour préparer votre visite de l’île.</figcaption>
+        </figure>
+        <figure class="slide">
+          <img src="images/OUVERTURE-DE-LA-MAISON-KARUKERA.png" alt="Soirée d’ouverture devant la façade illuminée" />
+          <figcaption><strong>Événements et rencontres</strong>Soirées, journées portes ouvertes, expositions.</figcaption>
+        </figure>
+        <figure class="slide">
+          <img src="images/20260814_maison-karukera-768x1024.png" alt="Architecture de la Maison Karukéra" />
+          <figcaption><strong>Architecture et patrimoine</strong>Un bâtiment de 1927 au cœur de la ville.</figcaption>
+        </figure>
+      </div>
+      <button class="carousel-btn prev" id="prevBtn" aria-label="Image précédente">‹</button>
+      <button class="carousel-btn next" id="nextBtn" aria-label="Image suivante">›</button>
+      <div class="dots" id="dots"></div>
+    </div>
+  </section>
+
+  <!-- ÉVÉNEMENTS -->
+  <section id="agenda" class="agenda">
+    <div class="agenda-inner">
+      <div class="agenda-text">
+        <h2>Événements</h2>
+        <p>Les rendez-vous à venir à la Maison Karukéra : vacances au pays, fêtes de fin d’année, journées portes ouvertes.</p>
+      </div>
+      <div class="posters">
+        <figure class="poster poster-a">
+          <img src="images/images-3.jpeg" alt="Affiche Vakans O Péyi, mardi 28 juillet de 14 h à 18 h" />
+        </figure>
+        <figure class="poster poster-b">
+          <img src="images/images-2.jpeg" alt="Affiche Nwèl an fanmi, dimanche 29 novembre 2026" />
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- INFOS -->
+  <section id="infos" class="infos">
+    <div class="container">
+      <h2>Informations pratiques</h2>
+      <div class="info-grid">
+        <div class="info-box">
+          <h3>Adresse</h3>
+          <p>5 square de la Banque<br>Place de la Victoire<br>97110 Pointe-à-Pitre, Guadeloupe</p>
+        </div>
+        <div class="info-box">
+          <h3>Horaires</h3>
+          <p>Du lundi au vendredi<br>7 h – 13 h<br>Fermé le dimanche</p>
+        </div>
+        <div class="info-box">
+          <h3>Contact</h3>
+          <p>Téléphone : 0590 99 77 77</p>
+          <a href="https://www.cg971.fr/maison-karukera/" target="_blank" rel="noopener" class="btn small">Site du Département</a>
+        </div>
+      </div>
+      <div class="socials">
+        <a href="#" target="_blank" rel="noopener">Facebook</a>
+        <a href="#" target="_blank" rel="noopener">Instagram</a>
+        <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 Maison Karukéra — Pointe-à-Pitre, Guadeloupe</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
