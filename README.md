@@ -1,6 +1,10 @@
 # Mon Site Vitrine
 
-Site vitrine présentant les activités de la Maison karukéra pour les touristes.
+Site vitrine présentant les activités de la Maison karukéra visiteurs pour : 
+- Les touristes, pour découvrir la destination et préparer leur séjour ;
+- Les habitants de Guadeloupe, pour mieux connaître et s’approprier leur territoire ;
+- Les familles et scolaires, dans une démarche de découverte et de transmission ;
+- Les professionnels du tourisme.
 
 ## Aperçu
 <img width="1238" height="786" alt="Capture d’écran 2026-12-15 à 09 34 20" src="https://github.com/user-attachments/assets/ad0104d4-b2be-439c-8d51-384b0348a684" />
